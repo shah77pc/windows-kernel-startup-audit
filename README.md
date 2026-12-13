@@ -51,8 +51,8 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tests\Test-KernelStart
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tests\Test-OfflineBootAudit.ps1 -TestBcd
 ```
 
-On the staged source, the live helper test passed 16 checks for path handling and synthetic boot-log parsing. The offline test passed 24 checks using disposable synthetic registry, driver, EFI, and BCD data; it verified that audited source bytes were unchanged.
+The live helper test passed 16 checks for path handling and synthetic boot-log parsing. The offline test passed 24 checks using disposable synthetic registry, driver, EFI, and BCD data; it verified that audited source bytes were unchanged.
 
 ## Included source
 
-The repository contains PowerShell, C#, XML, and Python source plus synthetic tests. Audit output is written locally when the scripts run.
+The toolkit includes PowerShell, C#, XML, and Python source plus synthetic tests. Audit output is written locally when the scripts run.
