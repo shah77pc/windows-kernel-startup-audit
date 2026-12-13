@@ -12,6 +12,8 @@ A read-only audit toolkit for two evidence sources: the running Windows installa
 
 `Native.cs` provides the live audit's Windows API calls. `OfflineRegistry.cs` reads an offline registry hive through the scanner environment's Microsoft Offline Registry Library. Both audits run as user-mode scripts.
 
+The audit commands read target evidence and write reports to a separate destination. The media builders create new WinPE and virtual-disk output artifacts.
+
 ## Run the live audit
 
 From an Administrator Windows PowerShell 5.1 prompt in this directory:
